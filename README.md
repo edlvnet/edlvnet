@@ -1,4 +1,4 @@
-# edlvnet
+# Edlvnet
 
 **IT Support Technician** → aiming for **Systems Administrator**, then **DevOps Engineer**
 
